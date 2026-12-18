@@ -1,0 +1,15 @@
+{
+  "id": "identity-001",
+  "title": "The suspicious login burst",
+  "level": "beginner",
+  "learning_objectives": ["Recognize repeated authentication failures", "Correlate source, account and time evidence"],
+  "events": [
+    {"timestamp":"2026-01-10T08:01:00Z","event_id":4625,"source_ip":"192.0.2.44","account":"training-user","host":"LAB-WS-01"},
+    {"timestamp":"2026-01-10T08:01:03Z","event_id":4625,"source_ip":"192.0.2.44","account":"training-user","host":"LAB-WS-01"},
+    {"timestamp":"2026-01-10T08:01:07Z","event_id":4625,"source_ip":"192.0.2.44","account":"training-user","host":"LAB-WS-01"}
+  ],
+  "questions": [
+    {"id":"q1","prompt":"Which documentation-only source appears in the failures?","accepted":["192.0.2.44"],"points":2,"explanation":"The same synthetic source appears in each event."},
+    {"id":"q2","prompt":"What is a proportionate first response?","accepted":["correlate identity logs and validate whether the activity is expected"],"points":3,"explanation":"Validate context before taking containment action."}
+  ]
+}
